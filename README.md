@@ -34,7 +34,7 @@ Bump `version` in `package.json` and `USER_AGENT` in `src/types.mjs`, merge to `
 ## Test
 
 ```sh
-node --test tests/
+node --test tests/*.test.mjs
 ```
 
 The tests run against a local fake of box's MCP server. They make no network calls.
